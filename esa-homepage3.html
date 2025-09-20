@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ESA 영어학원</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            background-color: #f0f0f0;
+        }
+
+        .container {
+            position: relative;
+            width: 100%;
+            max-width: 1000px;
+            overflow: hidden;
+        }
+
+        .container img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        /* 상담예약 버튼을 이미지 위에 위치시키고 스타일을 설정합니다. */
+        .call-to-action-button {
+            position: absolute;
+            bottom: 30px; /* 사진 하단으로부터의 위치를 조정 */
+            left: 20px; /* 사진 왼쪽으로부터의 위치를 조정 */
+            width: 200px;
+            height: 50px;
+            /* 배경색을 완전히 투명하게 설정하여 글자가 없어도 사진의 버튼처럼 보이게 함 */
+            background-color: transparent; 
+            border: 1px solid transparent;
+            border-radius: 25px;
+            box-shadow: none;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            cursor: pointer;
+        }
+
+        /* 버튼 호버 시 효과를 위해 투명한 배경을 추가함 */
+        .call-to-action-button:hover {
+            background-color: rgba(255, 255, 255, 0.3); /* 마우스를 올렸을 때 반투명한 흰색 */
+        }
+        
+        /* 링크 텍스트를 제거했으므로, a 태그에 스타일을 적용할 필요 없음 */
+        .call-to-action-button a {
+            display: block;
+            width: 100%;
+            height: 100%;
+            text-decoration: none;
+        }
+
+        @media (max-width: 768px) {
+            .call-to-action-button {
+                bottom: 15px;
+                left: 15px;
+                width: 150px;
+                height: 40px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .call-to-action-button {
+                bottom: 10px;
+                left: 10px;
+                width: 120px;
+                height: 30px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <img src="esa1.png" alt="ESA 영어학원 광고 이미지: 밝게 웃는 아이가 부엉이 그림과 태블릿을 들고 있고, '지금은 영어공부 시작할 때' 문구가 있습니다.">
+    <div class="call-to-action-button">
+        <a href="https://form.naver.com/edit/bPNypYePDocZEVMAFnEeJw" target="_blank"></a>
+    </div>
+</div>
+
+</body>
+</html>
